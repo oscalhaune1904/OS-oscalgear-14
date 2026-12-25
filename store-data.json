@@ -114,16 +114,7 @@
     }
   ],
   "users": [
-    {
-      "username": "oscalhaune",
-      "password": "Oscalhaune1904@",
-      "contact": "oscalhaune1904@gmail.com",
-      "role": "admin",
-      "banned": false,
-      "cart": [],
-      "createdAt": "21/12/2026"
-    },
-    {
+  {
       "username": "testuser01",
       "password": "pass1234",
       "contact": "0901234567",
