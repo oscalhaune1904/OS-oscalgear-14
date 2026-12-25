@@ -1,0 +1,30 @@
+# Sensitive configs & credentials (never commit)
+.env
+.env.*
+wp-config.php
+wp-config-local.php
+*.pem
+*.key
+
+# Backups & databases
+*.sql
+*.sql.gz
+*.zip
+*.tar.gz
+backups/
+wp-content/updraft/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies & build artifacts
+node_modules/
+vendor/
+.vercel/
+backup/
+
+.vercel
+.env*

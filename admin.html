@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trang Quản Trị — OSCAL GEAR</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap"></noscript>
+  <link rel="stylesheet" href="css/styles.css?v=white-pink-2">
+</head>
+<body class="admin-page-body">
+  <header class="site-header admin-cmd-header">
+    <div class="container header-inner">
+      <div class="admin-header-left">
+        <a href="index.html" class="brand-logo" aria-label="OSCAL GEAR Trang chủ">
+          <span class="brand-mark" aria-hidden="true">OS</span>
+          <span>OSCAL<span class="brand-accent">GEAR</span></span>
+        </a>
+        <span class="admin-live-pill">Quản trị hệ thống &bull; LIVE</span>
+      </div>
+
+      <div class="cmd-search-wrap admin-header-search">
+        <span class="cmd-search-icon" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </span>
+        <input id="cmd-quick-search" type="search" placeholder="Tra cứu nhanh hệ thống (mã đơn, SP, tài khoản)..." autocomplete="off">
+        <span class="cmd-kbd-hint">Ctrl+K</span>
+      </div>
+
+      <div class="header-actions">
+        <span class="admin-heartbeat-pill"><span class="hb-dot"></span> Hệ thống: Hoạt động</span>
+        <a href="index.html" class="header-btn">&larr; Về cửa hàng</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section" style="padding-top:28px;min-height:calc(100vh - 140px);">
+    <div class="container">
+      <div class="section-header admin-hero-header" style="margin-bottom:20px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+        <div>
+          <h1 class="section-title" style="font-size:1.6rem;">Bảng điều khiển Quản trị OSCAL GEAR</h1>
+          <p class="section-subtitle">Quản lý tổng quan doanh thu, sản phẩm, mã giảm giá, đơn hàng, phản hồi khách hàng và phân quyền tài khoản.</p>
+        </div>
+        <div id="admin-top-actions" class="admin-studio-dock" hidden></div>
+      </div>
+
+      <div id="admin-page-root" class="admin-page-card"></div>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="js/store.js" defer></script>
+  <script src="js/app.js?v=white-pink-1" defer></script>
+</body>
+</html>

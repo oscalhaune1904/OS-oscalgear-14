@@ -1,0 +1,11 @@
+{
+  "name": "oscalgear-store",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "admin": "node local-admin-server.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}

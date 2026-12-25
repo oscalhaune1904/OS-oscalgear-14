@@ -1,0 +1,40 @@
+# robots.txt - OSCAL GEAR (https://www.phamnguyenduchau.id.vn)
+# Tối ưu cho cả Search Engines truyền thống (SEO) và AI Generative Engines (GEO)
+
+User-agent: *
+Allow: /
+Allow: /products/
+Allow: /news/
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /checkout
+Disallow: /admin.html
+Disallow: /backup/
+Disallow: /api/
+Disallow: /*?*sort=
+Disallow: /*?*filter=
+
+# AI Search & Generative Engine Crawlers (GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://www.phamnguyenduchau.id.vn/sitemap.xml
+# LLMs Knowledge Index: https://www.phamnguyenduchau.id.vn/llms.txt

@@ -1,0 +1,5 @@
+# Keep Admin panel and local sync tools strictly on Local (not deployed to Vercel)
+admin.html
+local-admin-server.js
+start-admin.bat
+.env.local
