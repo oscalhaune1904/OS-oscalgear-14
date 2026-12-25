@@ -1,4 +1,4 @@
-# OSCAL GEAR — Website Gaming Gear & Blog Đánh Giá Chuẩn SEO/GEO oscalgear
+# OSCAL GEAR — Website Gaming Gear & Blog Đánh Giá Chuẩn SEO/GEO 
 
 > **OSCAL GEAR** là website bán lẻ gaming gear tại Việt Nam (Hà Nội & TP.HCM), xây dựng bằng HTML/CSS/JavaScript tĩnh và triển khai trên Vercel tại **https://www.phamnguyenduchau.id.vn**. Website gồm **26 sản phẩm** (chuột gaming, bàn phím Hall Effect, tai nghe IEM, màn hình QD-OLED, phụ kiện), **26 bài đánh giá chuyên sâu**, giỏ hàng, mã giảm giá, thanh toán COD/VietQR (chế độ thử nghiệm) và được tối ưu cho cả SEO truyền thống lẫn GEO (Generative Engine Optimization).
 
